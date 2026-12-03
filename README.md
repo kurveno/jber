@@ -1,7 +1,7 @@
 # jber
 
-[![CI](https://github.com/ref42/jber/actions/workflows/ci.yml/badge.svg)](https://github.com/ref42/jber/actions/workflows/ci.yml)
-[![Release](https://github.com/ref42/jber/actions/workflows/release.yml/badge.svg)](https://github.com/ref42/jber/releases/latest)
+[![CI](https://github.com/kurveno/jber/actions/workflows/ci.yml/badge.svg)](https://github.com/kurveno/jber/actions/workflows/ci.yml)
+[![Release](https://github.com/kurveno/jber/actions/workflows/release.yml/badge.svg)](https://github.com/kurveno/jber/releases/latest)
 
 jber means Just Gerber: it turns an Altium, KiCad or EasyEDA Gerber archive into
 a clean manufacturing set that a fab can read.
@@ -14,7 +14,7 @@ a clean manufacturing set that a fab can read.
 From source:
 
 ```sh
-cargo install --git https://github.com/ref42/jber
+cargo install --git https://github.com/kurveno/jber
 ```
 
 From crates.io:
